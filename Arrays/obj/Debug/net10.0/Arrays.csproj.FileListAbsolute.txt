@@ -1,0 +1,14 @@
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Arrays/bin/Debug/net10.0/Arrays
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Arrays/bin/Debug/net10.0/Arrays.deps.json
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Arrays/bin/Debug/net10.0/Arrays.runtimeconfig.json
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Arrays/bin/Debug/net10.0/Arrays.dll
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Arrays/bin/Debug/net10.0/Arrays.pdb
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Arrays/obj/Debug/net10.0/Arrays.GeneratedMSBuildEditorConfig.editorconfig
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Arrays/obj/Debug/net10.0/Arrays.AssemblyInfoInputs.cache
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Arrays/obj/Debug/net10.0/Arrays.AssemblyInfo.cs
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Arrays/obj/Debug/net10.0/Arrays.csproj.CoreCompileInputs.cache
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Arrays/obj/Debug/net10.0/Arrays.dll
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Arrays/obj/Debug/net10.0/refint/Arrays.dll
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Arrays/obj/Debug/net10.0/Arrays.pdb
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Arrays/obj/Debug/net10.0/Arrays.genruntimeconfig.cache
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Arrays/obj/Debug/net10.0/ref/Arrays.dll

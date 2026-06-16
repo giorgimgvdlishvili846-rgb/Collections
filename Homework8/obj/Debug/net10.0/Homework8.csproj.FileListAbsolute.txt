@@ -1,0 +1,14 @@
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Homework8/bin/Debug/net10.0/Homework8
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Homework8/bin/Debug/net10.0/Homework8.deps.json
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Homework8/bin/Debug/net10.0/Homework8.runtimeconfig.json
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Homework8/bin/Debug/net10.0/Homework8.dll
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Homework8/bin/Debug/net10.0/Homework8.pdb
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Homework8/obj/Debug/net10.0/Homework8.GeneratedMSBuildEditorConfig.editorconfig
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Homework8/obj/Debug/net10.0/Homework8.AssemblyInfoInputs.cache
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Homework8/obj/Debug/net10.0/Homework8.AssemblyInfo.cs
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Homework8/obj/Debug/net10.0/Homework8.csproj.CoreCompileInputs.cache
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Homework8/obj/Debug/net10.0/Homework8.dll
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Homework8/obj/Debug/net10.0/refint/Homework8.dll
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Homework8/obj/Debug/net10.0/Homework8.pdb
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Homework8/obj/Debug/net10.0/Homework8.genruntimeconfig.cache
+/Users/giorgi/Desktop/Tetris/MyfirstTasks/Arrays/Homework8/obj/Debug/net10.0/ref/Homework8.dll
